@@ -1,8 +1,11 @@
-initial : 41
+device:  # بخش تنظیمات دستگاه
+  name: "lab_sensor_1"  # نام دستگاه
+  power_on: true  # وضعیت روشن بودن دستگاه
+  max_temp_c: 30.0  # حداکثر دمای مجاز
 
-dataset:
-  adress:
-    main: "ssssssssss"
-    working_dir: "ddd"
-  filter:
-    status: "on"
+encoder:  # بخش تنظیمات انکدر
+  scale_factor: 2  # ضریب مقیاس‌دهی
+  threshold: 100.0  # مقدار آستانه
+
+sphere:  # بخش تنظیمات کره
+  radius: 3.0  # شعاع کره (باید بزرگ‌تر از صفر باشد)

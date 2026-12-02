@@ -17,3 +17,16 @@ if __name__ == "__main__":
     print(temp[0])
 
     print(Encoder_child()[0])
+
+class SimpleEncoder:  # تعریف کلاس SimpleEncoder برای مقیاس‌دهی ساده مقادیر
+    def __init__(self, scale: float = 1.0) -> None:  # مقداردهی اولیه ضریب مقیاس scale با پیش‌فرض 1.0
+        self.scale = scale  # ذخیره ضریب مقیاس روی نمونه ساخته شده
+
+    def encode_list(self, values: list[float]) -> list[float]:  # تبدیل لیست ورودی به لیست مقیاس‌شده
+        encoded = []  # ایجاد لیست خالی برای نگهداری خروجی
+        for v in values:  # پیمایش تک‌تک مقادیر ورودی
+            if v < 0:  # اگر عدد منفی بود
+                encoded.append(0.0)  # مقدار نامعتبر منفی را به صفر تبدیل کن
+            else:  # در غیر این صورت
+                encoded.append(v * self.scale)  # عدد را در ضریب مقیاس ضرب کن
+        return encoded  # برگرداندن لیست نهایی
