@@ -1,0 +1,10 @@
+cameras: #Group the settings for both camera views
+  side: #settings for the side view.
+    folder: "side_views"
+  folder: side_images #Folder containing side-view images
+front: #settings for the front view.
+  folder: front_images #Folder containing front-view images.
+selection: #group the file selection settings
+  extensions:
+    - ".png"
+    - ".jpg"
